@@ -1,1 +1,1 @@
-Batchbehandling: Medie-synk, miniaturebilleder, videoplakater, vedligeholdelse
+Batchbehandling: Mediesynkronisering, miniaturebilleder, videoplakater, vedligeholdelse
